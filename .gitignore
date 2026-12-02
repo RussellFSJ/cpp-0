@@ -1,0 +1,19 @@
+// files
+*.pdf
+*.txt
+
+// executables
+*.out
+
+// object files
+build
+*.o
+
+// libraries
+*.a
+*.so
+
+// vs code settings
+.vscode
+
+
